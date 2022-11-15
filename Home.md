@@ -17,9 +17,9 @@ following commands
 
 As a golden rule, it’s important to only use 'git rebase' on a local branch that we’re working on individually.
 
-1. 'git rebase'
+1. `git rebase`
 1. solve conflicts
-1. 'git rebase --continue' once you are satisfied with your changes
+1. `git rebase --continue` once you are satisfied with your changes
 
 A .gitignore file lets Git know which files, folders, and patterns to ignore, and not track them.
 
@@ -27,3 +27,13 @@ A .gitignore file lets Git know which files, folders, and patterns to ignore, an
 1. add comments '# my comment'
 1. file names 'thumbs.db'
 1. folder names 'node_modules/' to exclude all entire files in it ... for more see [patterns](https://git-scm.com/docs/gitignore#_pattern_format)
+
+Update local feature branch from remote main
+
+1. `git stash` hide the generated changes in the branch
+1. `git checkout main`
+1. `git fetch`
+1. `git merge origin/main`
+1. `git checkout <local_feature_branch>`
+1. `git merge main`
+1. `git stash pop`
