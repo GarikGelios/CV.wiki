@@ -10,6 +10,13 @@ Git workflow
 
 * `git clone <remote_repo_url>` copy the remote repository to your local environment, to your computer
 
+A .gitignore file lets Git know which files, folders, and patterns to ignore, and not track them.
+
+1. create a '.gitignore' file in the root folders
+2. add comments '# my comment'
+3. file names 'thumbs.db'
+4. folder names 'node_modules/' to exclude all entire files in it ... for more see [patterns](https://git-scm.com/docs/gitignore#_pattern_format)
+
 ## Fetch and merge changes from the remote
 
 * `git fetch` Fetches work from the remote into the local copy.
@@ -25,10 +32,24 @@ or
 ## Develop the feature on your branch and commit your work
 
 * work
-* `git status`
-* `git add <updated_file_2>` add the modified file to the stage
-  * `git add <updated_file_2> <updated_file_2` add the modified few files to the stage
+* `git status` check which files have been modified
+* `git add <updated_file_1>` add the modified file to the stage
+  * `git add <updated_file_1> <updated_file_2>` add the modified few files to the stage
   * `git add .` add the all modified files to the stage
+* `git reset HEAD -- <updated_file_2>` remove the unnecessary file from the stage
+* `git commit -m "Comment"` save modifications from stage to commit
+
+## Fetch and merge from the remote again (in case new commits were made while you were working)
+
+1. `git stash` hide the generated changes in the branch
+2. `git checkout main`
+3. `git fetch`
+4. `git merge origin/main`
+5. `git checkout <local_feature_branch>`
+6. `git merge main`
+7. `git stash pop`extract modifications from stash
+
+## Push your branch up to the remote for review
 
 following commands
 
@@ -45,19 +66,8 @@ As a golden rule, it’s important to only use 'git rebase' on a local branch th
 1. solve conflicts
 1. `git rebase --continue` once you are satisfied with your changes
 
-A .gitignore file lets Git know which files, folders, and patterns to ignore, and not track them.
 
-1. create a '.gitignore' file in the root folders
-1. add comments '# my comment'
-1. file names 'thumbs.db'
-1. folder names 'node_modules/' to exclude all entire files in it ... for more see [patterns](https://git-scm.com/docs/gitignore#_pattern_format)
 
 Update local feature branch from remote main
 
-1. `git stash` hide the generated changes in the branch
-1. `git checkout main`
-1. `git fetch`
-1. `git merge origin/main`
-1. `git checkout <local_feature_branch>`
-1. `git merge main`
-1. `git stash pop`
+
