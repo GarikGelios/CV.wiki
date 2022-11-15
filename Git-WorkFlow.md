@@ -6,6 +6,30 @@ Git workflow
 4. Fetch and merge from the remote again (in case new commits were made while you were working)
 5. Push your branch up to the remote for review
 
+### At the beginning
+
+* `git clone <remote_repo_url>` copy the remote repository to your local environment, to your computer
+
+## Fetch and merge changes from the remote
+
+* `git fetch` Fetches work from the remote into the local copy.
+* `git merge origin/main` Merges origin/master into your local branch.
+
+## Create a branch to work on a new project feature
+
+* `git branch <local_feature_branch>` create a branch for the new feature
+* `git checkout <local_feature_branch>` go to the new feature branch
+or
+* `git checkout -b <local_feature_branch>` all the same, only in one command
+
+## Develop the feature on your branch and commit your work
+
+* work
+* `git status`
+* `git add <updated_file_2>` add the modified file to the stage
+  * `git add <updated_file_2> <updated_file_2` add the modified few files to the stage
+  * `git add .` add the all modified files to the stage
+
 following commands
 
 * 'git clone' : Creates a local copy of a remote.
