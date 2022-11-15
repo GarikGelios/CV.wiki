@@ -53,17 +53,18 @@ or
 
 ### If the changes have already been added to the commit and you need to update the local branch
 
-`git checkout main`
-`git fetch`
-`git merge origin/main`
-`git checkout <local_feature_branch>`
-`git merge main`
-fix conflicts if they appear
+1. `git checkout main`
+2. `git fetch`
+3. `git merge origin/main`
+4. `git checkout <local_feature_branch>`
+5. `git merge main`
+6. fix conflicts if they appear
+7. `git commit -m "Resolve conflict"` if conflicts was appeared
 
 
 ## Push your branch up to the remote for review
 
-* 'git push origin <branch_name>' pushes a local branch to the origin remote.
+* `git push origin <branch_name>` pushes a local branch to the origin remote.
 * create a Pull Request
 
 following commands
