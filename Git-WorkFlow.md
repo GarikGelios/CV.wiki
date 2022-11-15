@@ -61,6 +61,16 @@ or
 6. fix conflicts if they appear
 7. `git commit -m "Resolve conflict"` if conflicts was appeared
 
+or with rebase
+
+> As a golden rule, it’s important to only use 'git rebase' on a local branch that we’re working on individually.
+
+...still needs to be practically verified.
+
+1. `git rebase`
+1. solve conflicts
+1. `git rebase --continue` once you are satisfied with your changes
+
 
 ## Push your branch up to the remote for review
 
@@ -72,10 +82,8 @@ following commands
 * 'git remote -v' : Lists a Git project’s remotes.
 * 'git log --oneline --graph --decorate --all' : nice view of commit history
 
-As a golden rule, it’s important to only use 'git rebase' on a local branch that we’re working on individually.
 
-1. `git rebase`
-1. solve conflicts
-1. `git rebase --continue` once you are satisfied with your changes
+
+
 
 
