@@ -43,21 +43,20 @@ or
 
 1. `git stash` hide the generated changes in the branch
 2. `git checkout main`
-3. `git fetch`
-4. `git merge origin/main`
+3. `git fetch` fetches work from the remote into the local copy.
+4. `git merge origin/main` merges origin/master into your local branch.
 5. `git checkout <local_feature_branch>`
 6. `git merge main`
 7. `git stash pop`extract modifications from stash
 
 ## Push your branch up to the remote for review
 
+* 'git push origin <branch_name>' pushes a local branch to the origin remote.
+* create a Pull Request
+
 following commands
 
-* 'git clone' : Creates a local copy of a remote.
 * 'git remote -v' : Lists a Git project’s remotes.
-* 'git fetch' : Fetches work from the remote into the local copy.
-* 'git merge origin/main' : Merges origin/master into your local branch.
-* 'git push origin <branch_name>' : Pushes a local branch to the origin remote.
 * 'git log --oneline --graph --decorate --all' : nice view of commit history
 
 As a golden rule, it’s important to only use 'git rebase' on a local branch that we’re working on individually.
@@ -65,9 +64,5 @@ As a golden rule, it’s important to only use 'git rebase' on a local branch th
 1. `git rebase`
 1. solve conflicts
 1. `git rebase --continue` once you are satisfied with your changes
-
-
-
-Update local feature branch from remote main
 
 
