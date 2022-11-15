@@ -41,6 +41,8 @@ or
 
 ## Fetch and merge from the remote again (in case new commits were made while you were working)
 
+### If the changes have not yet been added to the commit, you do not want to create an extra
+
 1. `git stash` hide the generated changes in the branch
 2. `git checkout main`
 3. `git fetch` fetches work from the remote into the local copy.
@@ -48,6 +50,16 @@ or
 5. `git checkout <local_feature_branch>`
 6. `git merge main`
 7. `git stash pop`extract modifications from stash
+
+### If the changes have already been added to the commit and you need to update the local branch
+
+`git checkout main`
+`git fetch`
+`git merge origin/main`
+`git checkout <local_feature_branch>`
+`git merge main`
+fix conflicts if they appear
+
 
 ## Push your branch up to the remote for review
 
