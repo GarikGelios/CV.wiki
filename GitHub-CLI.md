@@ -18,7 +18,7 @@ Download and execute the installer for your operating system from the [GitHub CL
   * `git checkout -b <issue_branch_name>`
   * `git add .`
   * `git commit -a -m “Comment”`
-  * `git push --set-upstream origin fix-magic8`
+  * `git push --set-upstream origin <issue_branch_name>`
 
 * `gh pr create`
   * Linking a pull request to an issue: 
