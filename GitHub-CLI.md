@@ -21,5 +21,5 @@ Download and execute the installer for your operating system from the [GitHub CL
   * `git push --set-upstream origin <issue_branch_name>`
 
 * `gh pr create`
-  * Linking a pull request to an issue: 
+  * [Linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) 
 
