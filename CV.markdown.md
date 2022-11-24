@@ -57,13 +57,13 @@ translating business needs into requirements documentation (**BRD**, **SRS**, **
 ## Additional Information
 
 - location: Poland, Gdynia (Trójmiasto)
-- work permit based on Karta Polaka [^1]
+- work permit based on Karta Polaka <sup>[1](#myfootnote1)</sup>
 - employment opportunities:
   - Full-time (_Umowa o Pracę_)
-  - Contract B2B [^2]
+  - Contract B2B <sup>[2](#myfootnote2)</sup>
 
-[^1]: [gov.pl: Karta Polaka – informacje ogólne](https://www.gov.pl/web/bialorus/karta-polaka-informacje-ogolne)
-[^2]: [ceidg.gov.p: Dane publiczne wpisu (NIP/REGON)](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/SearchDetails.aspx?Id=8abd62b0-7993-423a-8189-2ebadab64dac)
+<a name="myfootnote1">1</a>: [gov.pl: Karta Polaka – informacje ogólne](https://www.gov.pl/web/bialorus/karta-polaka-informacje-ogolne)<br>
+<a name="myfootnote2">2</a>: [ceidg.gov.p: Dane publiczne wpisu (NIP/REGON)](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/SearchDetails.aspx?Id=8abd62b0-7993-423a-8189-2ebadab64dac)
 
 ## Work history
 
