@@ -31,27 +31,27 @@ translating business needs into requirements documentation (**BRD**, **SRS**, **
 
 <div>
 <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="assets\img\HTML5-w.png">
-   <source media="(prefers-color-scheme: light)" srcset="[assets\img\HTML5.png](https://github.com/GarikGelios/CV/blob/main/assets/img/HTML5.png)">
+   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/GarikGelios/CV/blob/main/assets/img/HTML5-w.png">
+   <source media="(prefers-color-scheme: light)" srcset="https://github.com/GarikGelios/CV/blob/main/assets/img/HTML5.png">
 <img height="80" alt="HTML5" src="assets\img\HTML5.png">
 </picture>
 <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="assets\img\CSS3-w.png">
-   <source media="(prefers-color-scheme: light)" srcset="assets\img\CSS3.png">
-<img height="80" alt="CSS3" src="assets\img\CSS3.png">
+   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/GarikGelios/CV/blob/main/assets/img/CSS3-w.png">
+   <source media="(prefers-color-scheme: light)" srcset="https://github.com/GarikGelios/CV/blob/main/assets/img/CSS3.png">
+<img height="80" alt="CSS3" src="https://github.com/GarikGelios/CV/blob/main/assets/img/CSS3.png">
 </picture>
-<img height="80" alt="Bootstrap" src="assets\img\Bootstrap.png">
-<img height="80" alt="Sass" src="assets\img\Sass.png">
-<img height="80" alt="GIT" src="assets\img\Git.png">
+<img height="80" alt="Bootstrap" src="https://github.com/GarikGelios/CV/blob/main/assets/img/Bootstrap.png">
+<img height="80" alt="Sass" src="https://github.com/GarikGelios/CV/blob/main/assets/img/Sass.png">
+<img height="80" alt="GIT" src="https://github.com/GarikGelios/CV/blob/main/assets/img/Git.png">
 <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="assets\img\GitHub-w.png">
-   <source media="(prefers-color-scheme: light)" srcset="assets\img\GitHub.png">
-   <img height="80" alt="GitHub" src="assets\img\GitHub.png">
+   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/GarikGelios/CV/blob/main/assets/img/GitHub-w.png">
+   <source media="(prefers-color-scheme: light)" srcset="https://github.com/GarikGelios/CV/blob/main/assets/img/GitHub.png">
+   <img height="80" alt="GitHub" src="https://github.com/GarikGelios/CV/blob/main/assets/img/GitHub.png">
 </picture>
-<img height="80" alt="JavaScript" src="assets\img\JavaScript.png">
-<img height="80" alt="Node.JS" src="assets\img\NodeJS.png">
-<img height="80" alt="NPM" src="assets\img\NPM.png">
-<img height="80" alt="Vue.JS" src="assets\img\VueJS.png">
+<img height="80" alt="JavaScript" src="https://github.com/GarikGelios/CV/blob/main/assets/img/JavaScript.png">
+<img height="80" alt="Node.JS" src="https://github.com/GarikGelios/CV/blob/main/assets/img/NodeJS.png">
+<img height="80" alt="NPM" src="https://github.com/GarikGelios/CV/blob/main/assets/img/NPM.png">
+<img height="80" alt="Vue.JS" src="https://github.com/GarikGelios/CV/blob/main/assets/img/VueJS.png">
 <div>
 
 ## Additional Information
