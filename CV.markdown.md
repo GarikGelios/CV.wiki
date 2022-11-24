@@ -32,7 +32,7 @@ translating business needs into requirements documentation (**BRD**, **SRS**, **
 <div>
 <picture>
    <source media="(prefers-color-scheme: dark)" srcset="assets\img\HTML5-w.png">
-   <source media="(prefers-color-scheme: light)" srcset="assets\img\HTML5.png">
+   <source media="(prefers-color-scheme: light)" srcset="[assets\img\HTML5.png](https://github.com/GarikGelios/CV/blob/main/assets/img/HTML5.png)">
 <img height="80" alt="HTML5" src="assets\img\HTML5.png">
 </picture>
 <picture>
