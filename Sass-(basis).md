@@ -28,7 +28,7 @@ sass/
 </pre>
 
 ### Importing
-in main.scss add
+In main.scss add the files you created. Add variables and other helpers ones first, because refer to them in other files
 <pre>
 @import "helpers/variables";
 @import "helpers/functions";
