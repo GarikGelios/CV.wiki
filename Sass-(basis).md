@@ -1,5 +1,4 @@
-## Step 1: Install a Sass or Less transpiler
-
+## Step 1:
 
 
 ### Nesting Selectors
@@ -54,7 +53,7 @@
 }
 </pre>
 
-### Maps
+### @Maps
 <pre>$border-size: ("min": 2px, "medium": 4px, "max": 6px)</pre>
 ↓ use it in .scss
 <pre>
