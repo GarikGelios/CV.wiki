@@ -3,6 +3,45 @@
 ### Step 1:
 
 
+## Sass Structure
+
+### Folders and files
+
+<pre>
+sass/
+|
+|- components/
+|  |- _buttons.scss
+|  |- _carouse.scss
+|  |- _cover.scss
+|- helpers/
+|  |- _variables.scss
+|  |- _functions.scss
+|  |- _mixins.scss
+|- layout/
+|  |- _grid.scss
+|  |- _header.scss
+|  |- _footer.scss
+|- pages/
+|  |- _home.scss
+| main.scss
+</pre>
+
+### Importing
+in main.scss add
+<pre>
+@import "helpers/variables";
+@import "helpers/functions";
+@import "helpers/mixins";
+@import "components/buttons";
+@import "components/carousel";
+@import "components/cover";
+@import "layout/grid";
+@import "layout/header";
+@import "layout/footer";
+@import "pages/home";
+</pre>
+
 ## Usage
 
 ### Nesting Selectors
