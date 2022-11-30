@@ -1,4 +1,8 @@
-## Nesting Selectors
+## Step 1: Install a Sass or Less transpiler
+
+
+
+### Nesting Selectors
 <pre> .parent {
   color: blue;
   .child {
@@ -21,7 +25,7 @@
     font-size: 12px;
 }</pre>
 
-## Nesting Properties
+### Nesting Properties
 <pre>.parent {
   font : {
     family: Roboto, sans-serif;
@@ -36,12 +40,12 @@
   font-decoration: none;
 }</pre>
 
-## Variables In Sass
+### Variables In Sass
 <pre>$translucent-white: rgba(255,255,255,0.3);</pre>
 ↓ use it in .scss
 <pre>`background-color: $translucent-white;`</pre>
 
-## Lists
+### Lists
 <pre>$standard-border: 4px solid black;</pre>
 ↓ use it in .scss
 <pre>
@@ -50,15 +54,16 @@
 }
 </pre>
 
-## Maps
+### Maps
 <pre>$border-size: ("min": 2px, "medium": 4px, "max": 6px)</pre>
 ↓ use it in .scss
 <pre>
 read more about Function
 </pre>
 
-## Mixin
-create a variable with a set of prepared properties
+### Mixin
+Create a variable with a set of prepared properties.
+If there are variables+parameters in the rules сreate "@mixin name" to describe rule and use "@include mixin_name" to add into class rules described in mixin without combining into one declaration and rules
 <pre>
 @mixin backface-visibility {
   backface-visibility: hidden;
@@ -93,7 +98,7 @@ div { //passes out of order but explicitly defined
 }
 </pre>
 
-## Functions
+### Functions
 <pre>
 @each $item in $list {
   //some rules and or conditions
@@ -128,7 +133,7 @@ width: if( $condition, $value-if-true, $value-if-false);
 }
 </pre>
 
-## @Extend
+### @Extend
 Use rules fron another class
 <pre>
 .lemonade {
@@ -141,7 +146,7 @@ Use rules fron another class
 }
 </pre>
 
-## %Placeholders
+### %Placeholders
 Create %placeholder with a ruleset and use "@extend %placeholder_name" in class to add "class_name" to the declaration of the rules described in the placeholder
 <pre>
 %absolute{
@@ -175,6 +180,3 @@ use it in .scss
   position: absolute;
 }
 </pre>
-
-## @Mixin
-if there are variables+parameters in the rules сreate "@mixin name" to describe rule and use "@include mixin_name" to add into class rules described in mixin without combining into one declaration and rules
