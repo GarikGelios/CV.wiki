@@ -57,14 +57,14 @@
 }
 </pre>
 
-### @Maps
+### Maps
 <pre>$border-size: ("min": 2px, "medium": 4px, "max": 6px)</pre>
 ↓ use it in .scss
 <pre>
 read more about Function
 </pre>
 
-### Mixin
+### @Mixin
 Create a variable with a set of prepared properties.
 If there are variables+parameters in the rules сreate "@mixin name" to describe rule and use "@include mixin_name" to add into class rules described in mixin without combining into one declaration and rules
 <pre>
