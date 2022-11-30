@@ -142,3 +142,39 @@ Use rules fron another class
 </pre>
 
 ## %Placeholders
+Create %placeholder with a ruleset and use "@extend %placeholder_name" in class to add "class_name" to the declaration of the rules described in the placeholder
+<pre>
+%absolute{
+   position: absolute;
+}
+</pre>
+use it in .scss
+<pre>
+.banner {
+  font-family: 'Pacifico', cursive;
+  border: {
+    top: $border;
+    bottom: $border;
+  } 
+
+  .slogan {
+    background-color: $translucent-white;
+    @include dimensions(50%, 200px);
+    @extend %absolute;
+
+    span {
+      @extend %center;
+      @extend %absolute;
+    }
+  }
+}
+</pre> 
+↓ .css
+<pre>
+.banner .slogan, .banner .slogan span {
+  position: absolute;
+}
+</pre>
+
+## @Mixin
+if there are variables+parameters in the rules сreate "@mixin name" to describe rule and use "@include mixin_name" to add into class rules described in mixin without combining into one declaration and rules
