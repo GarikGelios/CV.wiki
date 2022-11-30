@@ -1,0 +1,144 @@
+## Nesting Selectors
+<pre> .parent {
+  color: blue;
+  .child {
+    font-size: 12px;
+  }
+  &:hover {
+  color: black;
+  }
+}</pre>
+↓CSS:
+<pre>.parent {
+  color: blue;
+}
+
+.parent:hover {
+  color: black;
+}
+
+.parent .child {
+    font-size: 12px;
+}</pre>
+
+## Nesting Properties
+<pre>.parent {
+  font : {
+    family: Roboto, sans-serif;
+    size: 12px;
+    decoration: none;
+  }
+}</pre>
+↓CSS:
+<pre>.parent {
+  font-family: Roboto, sans-serif;
+  font-size: 12px;
+  font-decoration: none;
+}</pre>
+
+## Variables In Sass
+<pre>$translucent-white: rgba(255,255,255,0.3);</pre>
+↓ use it in .scss
+<pre>`background-color: $translucent-white;`</pre>
+
+## Lists
+<pre>$standard-border: 4px solid black;</pre>
+↓ use it in .scss
+<pre>
+.parent {
+  border: $standard-border;
+}
+</pre>
+
+## Maps
+<pre>$border-size: ("min": 2px, "medium": 4px, "max": 6px)</pre>
+↓ use it in .scss
+<pre>
+read more about Function
+</pre>
+
+## Mixin
+create a variable with a set of prepared properties
+<pre>
+@mixin backface-visibility {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  -moz-backface-visibility: hidden;
+  -ms-backface-visibility: hidden;
+  -o-backface-visibility: hidden;
+}
+</pre>
+can contains arguments +with default value +with nesting
+<pre>
+@mixin dashed-border($width, $color: #FFF) {
+  border: {
+     color: $color;
+     width: $width;
+     style: dashed;
+  }
+}
+</pre>
+↓ use it in .scss
+<pre>
+span { //only passes non-default argument
+    @include dashed-border(3px);
+}
+ 
+p { //passes both arguments
+    @include dashed-border(3px, green);
+}
+ 
+div { //passes out of order but explicitly defined
+   @include dashed-border(color: purple, width: 5px); 
+}
+</pre>
+
+## Functions
+<pre>
+@each $item in $list {
+  //some rules and or conditions
+}
+
+@for $i from $begin through $end {
+   //some rules and or conditions
+}
+
+width: if( $condition, $value-if-true, $value-if-false);
+</pre>
+↓ use it in .scss
+<pre>
+@for $i from 1 through $total {
+  .ray:nth-child(#{$i}) {
+    background: adjust-hue(blue, $i * $step);
+    width: if($i % 2 == 0, 300px, 350px);
+    margin-left: if($i % 2 == 0, 0px, 50px);
+   }
+}
+
+@mixin deck($suit) {
+ @if($suit == hearts || $suit == spades){
+   color: blue;
+ }
+ @else-if($suit == clovers || $suit == diamonds){
+   color: red;
+ }
+ @else{
+   //some rule
+ }
+}
+</pre>
+
+## @Extend
+Use rules fron another class
+<pre>
+.lemonade {
+  border: 1px yellow;
+  background-color: #fdd;
+}
+.strawberry {
+  @extend .lemonade;
+  border-color: pink;
+}
+</pre>
+
+## %Placeholders
