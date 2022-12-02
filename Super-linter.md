@@ -5,7 +5,7 @@
 |-.github/
   |-linters/
     |-markdown-lint.yml
-    |-...
+    |-.stylelintrc.json
   |-workflow/
     |-linter.yml  
 ```
