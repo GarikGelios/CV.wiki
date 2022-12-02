@@ -10,4 +10,4 @@
     |-linter.yml  
 ```
 2. In linte.yml add [connecting with GitHub Action Workflow](https://github.com/github/super-linter#example-connecting-github-action-workflow)
-3. Setup linters from [basic template](https://github.com/github/super-linter/tree/main/TEMPLATES) for your needs
+3. Add in `linters/` folder [basic template](https://github.com/github/super-linter/tree/main/TEMPLATES) and setup it for your needs
