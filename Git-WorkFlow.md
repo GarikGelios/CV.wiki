@@ -38,6 +38,7 @@ or
   * `git add .` add the all modified files to the stage
 * `git reset HEAD -- <updated_file_2>` remove the unnecessary file from the stage
 * `git commit -m "Comment"` save modifications from stage to commit
+* if foget smth not significant `git commit --amend --no-edit`
 
 ## Fetch and merge from the remote again (in case new commits were made while you were working)
 
@@ -60,6 +61,7 @@ or
 5. `git merge main`
 6. fix conflicts if they appear
 7. `git commit -m "Resolve conflict"` if conflicts was appeared
+8. if foget smth not significant `git commit --amend --no-edit`
 
 or with rebase
 
