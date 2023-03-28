@@ -79,16 +79,20 @@ I develop software solutions with a diverse skill set that includes marketing an
 <img src="https://github.com/GarikGelios/CV/blob/main/assets/img/webpack.png" height="50" alt="webpack" title="webpack">
 
 ## Certification
+
 - Professional Scrum Master™ I [Credential](https://www.credly.com/badges/5a4eea6d-a152-43dd-a794-6fa0b05defb3/linked_in?t=ricxo1)
 
 ## Courses & Certificates
+
 > Additional education that I regularly do to be in trend and improve my skills.
 
 #### 2023
+
 - January 12: [Learn Vue.js Course](https://www.codecademy.com/profiles/GarikGelios/certificates/db927a84bf4bba96bb285ee6a85466fc)
 - January 11: [Learn Intermediate JavaScript Course](https://www.codecademy.com/profiles/GarikGelios/certificates/512386fdc7f6c934f98b01e6afa8285a)
 
 #### 2022
+
 - December 8: [Learn Bootstrap Course](https://www.codecademy.com/profiles/GarikGelios/certificates/0595479d03627a8cb816b069000e4d06)
 - December 1: [Learn Build Tools Course](https://www.codecademy.com/profiles/GarikGelios/certificates/abe75630eb1ba0fda976c5d1053ecd29)
 - November 29: [Learn Sass Course](https://www.codecademy.com/profiles/GarikGelios/certificates/eb1ffda40f347629dcef6de33d3f9741)
@@ -102,18 +106,30 @@ I develop software solutions with a diverse skill set that includes marketing an
 - 23 February: [Introduction to Project Management with PRINCE2](https://www.udemy.com/certificate/UC-ead0cf63-13ab-4859-9053-f42df67c9743/)
 - 3 February: [Introduction to Business Analytics](https://www.udemy.com/certificate/UC-486d03da-4c4a-4d69-9cb7-7a738fef983f/)
 
-2021
+#### 2021
 
 - 20 December: [The Business Intelligence Analyst Course](https://www.udemy.com/certificate/UC-3ab4bcc0-1fa1-491b-bd1e-8ae1117431fb/)
 - 20 September: [The Project Management Course: Beginner to PROject Manager](https://www.udemy.com/certificate/UC-6534079e-ba95-47ce-ac46-086b8eaa79c5/)
 - 28 May: [BPMN for business analysts](https://www.udemy.com/certificate/UC-c8e49759-4d2d-4c0a-9a31-2c01f4cf64dd/)
 
-2020
+#### 2020
 
 - 30 December: [Objective and Key Results (OKR)](https://www.udemy.com/certificate/UC-b2cb570c-2160-4e17-b0b3-f69650c3fdeb/)
 - 21 March: [Learn JavaScript Course](https://www.codecademy.com/profiles/GarikGelios/certificates/705dcb15de0da4dd9d9fc4f3274b430e)
 
-2019
+#### 2019
 
 - 27 October: [Learn Asynchronous JavaScript Course](https://www.codecademy.com/profiles/GarikGelios/certificates/257c50bca4561663476f2fa8f6ac410c)
 - 8 July: [Integrated Business Analysis and Project Management Course](https://www.linkedin.com/posts/garik-alexeev_%D1%85%D0%BE%D1%87%D1%83-%D0%BF%D0%BE%D1%85%D0%B2%D0%B0%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%B0%D1%87%D0%B8%D0%B2%D0%BA%D0%BE%D0%B9-%D0%BA%D1%83%D1%80%D1%81-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D1%8E%D1%89%D0%B8%D1%85-activity-6559472029295345664-YE3o/?utm_source=share&amp;utm_medium=member_desktop)
+- 24 February: [Learn Sass Course](https://www.codecademy.com/profiles/GarikGelios/certificates/eb1ffda40f347629dcef6de33d3f9741)
+- 22 February: [Learn CSS Course](https://www.codecademy.com/profiles/GarikGelios/certificates/9a5bb1fc45b4281af1fffec93b0aaf05)
+- 21 February: [Learn HTML Course](https://www.codecademy.com/profiles/GarikGelios/certificates/9eb0741e5ebef1f9f58a53bfac67d3a7)
+- 11 February: [JavaScript Tutorial course](https://www.sololearn.com/Certificate/CT-CPWLTUEV/pdf)
+
+#### 2017
+
+- 16 February [PHP Tutorial course](https://www.sololearn.com/Certificate/CT-IA1JWH2D/pdf)
+- 25 January [CSS Fundamentals course](https://www.sololearn.com/Certificate/CT-T97IS6O6/pdf)
+- 12 January [HTML Fundamentals course](https://www.sololearn.com/Certificate/CT-XO8OJZON/pdf)
+
+
