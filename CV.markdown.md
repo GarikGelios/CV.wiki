@@ -13,7 +13,7 @@ I develop software solutions with a diverse skill set that includes marketing an
 - [About](#about)
 - [Skills](#skills)
 - [Certification](#certification)
-- [Courses & certificates](#Courses & certificates)
+- [Courses](#courses)
 - [Work experience](#experience)
 - [Volunteering](#volunteering)
 - [Education](#education)
@@ -82,7 +82,7 @@ I develop software solutions with a diverse skill set that includes marketing an
 
 - Professional Scrum Master™ I [Credential](https://www.credly.com/badges/5a4eea6d-a152-43dd-a794-6fa0b05defb3/linked_in?t=ricxo1)
 
-## Courses & Certificates
+## Courses
 
 > Additional education that I regularly do to be in trend and improve my skills.
 
@@ -132,4 +132,40 @@ I develop software solutions with a diverse skill set that includes marketing an
 - 25 January [CSS Fundamentals course](https://www.sololearn.com/Certificate/CT-T97IS6O6/pdf)
 - 12 January [HTML Fundamentals course](https://www.sololearn.com/Certificate/CT-XO8OJZON/pdf)
 
+## Work experience
 
+### [AWTG LTD](https://awtg.co.uk/)
+
+IT outsourcing | United Kingdom, London
+
+- **Business Analyst** , *February 2022 / Until now*
+    - Reviewing source documentation with requirements;
+    - Negotiations with the customer to clarify the wishes and strict requirements;
+    - Requirements analysis and documentation creation in Confluence (IEEE 830-1993);
+    - Negotiations in search of trade-offs in technical solutions and expected utility/value;
+    - Technical support, consultation and creating guides for administrators and users;
+    - Design approval (Figma).
+
+- **Project Manager** , *February 2022 / Until now*
+  - Scheduling meetings with the development team and stakeholders (MS Teams);
+  - Definition of areas of responsibility for coordination of activities (RACI-matrix);
+  - Creating tasks in Jira to implement the requirements from the documentation;
+  - Distribution of tasks by technical areas (web, iOS, Android);
+  - Decomposition and estimation of tasks with the team;
+  - Candidate interviews, one-on-one interviews, team member performance summaries.
+
+### [STSof](https://lbragro.tilda.ws/career)
+
+agricultural machinery, retail | Belarus, Minsk
+
+- **Business Analyst**, *August 2021 / February 2022*
+  - investigation of the calculation and forecast of the goods delivery cost;
+  - data analysis for individual goods recommendations;
+  - analysis and forecast of goods balances in customer warehouses;
+  - description of data synchronization with a personal account, 1C system and connected CRM services;
+  - construction and schematic representation of goals and metrics (BPMN, Mind map)
+
+- **Project Manager**, *December 2019 / February 2022*
+  - organization of information collection and delivery of new features (Excel);
+  - task management (Planfix);
+  - description, decomposition and estimation.
