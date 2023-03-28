@@ -13,7 +13,7 @@ I develop software solutions with a diverse skill set that includes marketing an
 - [About](#about)
 - [Skills](#skills)
 - [Certification](#certification)
-- [Courses & certificates](#courses)
+- [Courses & certificates](#Courses & certificates)
 - [Work experience](#experience)
 - [Volunteering](#volunteering)
 - [Education](#education)
