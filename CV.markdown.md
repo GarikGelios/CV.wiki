@@ -169,3 +169,18 @@ agricultural machinery, retail | Belarus, Minsk
   - organization of information collection and delivery of new features (Excel);
   - task management (Planfix);
   - description, decomposition and estimation.
+
+### [IB.BY](https://www.ib.by/)
+
+web development | Belarus, Minsk
+
+- **Project manager**, *May 2019 / November 2019*
+  - technical support old Drupal sites;
+  - task management in (Planfix, Trello);
+  - preparation of layouts (Axure);
+  - description, decomposition and estimation.
+
+- **Front-end developer**, *March 2019 / May 2019*
+  - Drupal8 theming with Bootstrap;
+  - creating email templates with Foundation for emails;
+  - development of simple calculators and quizzes with JavaScript.
