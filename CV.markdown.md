@@ -275,3 +275,36 @@ Belarus, Minsk
 - Belarusian Native language, C1-C2 
 - Ukrainian Intermediate, B1-B2 
 
+## Portfolio
+
+> Sites that have survived and I have permission to show them as my work.
+
+### [WykupAvto.by](https://wykupavto.by/)
+
+<img src="https://github.com/GarikGelios/CV/blob/main/assets/img/portfolio/wykupavto.jpg" width="350" alt="wykupavto">
+
+*August 2016*, [git](https://github.com/GarikGelios/wykupavto)
+
+My first static website for a work colleague. Website for buying used cars throughout Belarus. Design, icons and pictures are mostly created by me. A friend helped me a little to make a feedback form.
+
+Learned and used: HTML, CSS, Bootstrap, PHP, Font Awesome
+
+### [msvet.by](https://web.archive.org/web/20220315000151/https://msvet.by/)
+
+<img src="https://github.com/GarikGelios/CV/blob/main/assets/img/portfolio/msvet.jpg" width="350" alt="msvet">
+
+*April 2017*, [git](https://github.com/margloG/msvet)
+
+My first joint freelance project with friends. Design and layout were my area of responsibility, all elements are drawn from scratch in Adobe Illustrator. The client's ideas seemed crazy, now it looks very cool for a portfolio, in my opinion.
+
+Learned and used: HTML, CSS, Bootstrap, Font Awesome, Adobe Illustrator, SVG, Python
+
+### [KJ-Taxi.by](https://kj-taxi.by/) 
+
+*May 2020*, [git](https://github.com/GarikGelios/kj-taxi.by)
+
+Practicing JS made a site for a friend recruiting taxi drivers. Inspired by the design from Pinterest, I implemented my ideas on how to make the site attractive.
+
+Learned and used: HTML, CSS, Bootstrap, Node.js, Express.js, Nodemailer, Font Awesome, reCAPTCHA
+
+
