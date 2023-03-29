@@ -184,3 +184,94 @@ web development | Belarus, Minsk
   - Drupal8 theming with Bootstrap;
   - creating email templates with Foundation for emails;
   - development of simple calculators and quizzes with JavaScript.
+
+### MaxFoodTrade LLC
+
+fast food: pizza and burgers | Belarus, Minsk
+
+- **Marketing specialist**, *June 2018 / February 2019*
+  - marketing projects оrganization for 2 fast food chains Presto Pizza and Funny Chicken in 8 outlets in Belarus;
+  - inventing schemes of special trade offers;
+  - online and offline advertising;
+  - search, coordination, setting tasks and control of contractors;
+  - advertising effectiveness analysis and reporting;
+  - concept development and tasks preparation for designers.
+
+### [Protsvetok.by LLC](https://procvetok.by/)
+
+seedlings and flowers, retail | Belarus, Minsk
+
+- **Marketing specialist**, *April 2017 / August 2018*
+  - creation of text and graphic content on the site (Photoshop+Illustrator);
+  - promotional emails and push notifications;
+  - analysis of the effectiveness of advertising channels and omnichannel sequence (Google Analytics + Yandex.Metrica + Excel);
+  - creating email templates with Foundation for emails.
+
+### [24shop.by LCC](https://24shop.by/)
+
+store aggregator, retail | Belarus, Minsk
+
+- **Marketing specialist**, *April 2016 / March 2017*
+  - creation of text and graphic content on the site (Photoshop + Illustrator);
+  - analysis of goods for the selection of thematic discounts and sales;
+  - promotional emails and push notifications;
+  - analysis of the effectiveness of advertising channels (Google Analytics + Yandex.Metrica + Excel).
+
+### Temp Tay LLC
+
+sexy underwear retailer | Belarus, Minsk
+
+- **System Administrator Assistant**, *March 2016 / April 2016*
+  - internship;
+  - image preparation and content management (Photoshop);
+  - adaptation site for mobile devices (css media queries);
+  - setting up software and equipment in the office.
+
+> ...previous experience in garment production: cutter, tailor, salon administrator. I worked as a construction worker for extra pocket money: carrying loads, mixing mortars, laying tiles etc.
+
+## Volunteering
+
+### [rock.aplus.fm](https://vk.com/aplusrock_radio)
+
+internet radio | Belarus, Minsk
+
+- **RJ (radio host)**, *January 2015 / September 2016*
+  - live broadcasts;
+  - reviews and announcements of events;
+  - holding contests;
+  - reading news and advertising blocks;
+  - regular interviews with guests.
+
+### [Questoria Minsk](https://minsk.questoria.by/)
+
+corporate role-playing games | Belarus, Minsk
+
+- **Animator**, *July 2016 / May 2017*
+  - study of game scripts;
+  - training of game participants;
+  - adaptation and support of participants;
+  - creating an atmosphere of celebration and easy communication.
+
+## Education
+
+### [School of Business and Management of Technology of BSU](https://sb.bsu.by/)
+
+Belarus, Minsk
+
+- **Bachelor's degree Business administration**, *September 2013 / July 2018*
+
+### [City College of Garment](http://ptkshp.minsk.edu.by/)
+
+Belarus, Minsk
+
+- **Fashion designer**, *September 2011 / July 2013*
+- **Tailor, Cutter**, *September 2008 / July 2011*
+
+### Languages
+
+- English Upper-Intermediate, B2-C1 
+- Polish Pre-Intermediate, A2-B1; 
+- Russian Native language, C1-C2 
+- Belarusian Native language, C1-C2 
+- Ukrainian Intermediate, B1-B2 
+
