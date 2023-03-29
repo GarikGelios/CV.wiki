@@ -2,6 +2,35 @@
 
 ![my photo](https://avatars.githubusercontent.com/u/14859611?s=240&v=4)
 
+## Contact
+
+- [+48 *** *** ***](tel:+48)
+- [garikgelios@gmail.com](mailto:garikgelios@gmail.com)
+- Poland, Pomeranian, Trójmiasto (*Gdańsk, Gdynia, and Sopot*)
+
+<a href="https://www.linkedin.com/in/garik-alexeev/"><img src="https://camo.githubusercontent.com/a80d00f23720d0bc9f55481cfcd77ab79e141606829cf16ec43f8cacc7741e46/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e6b6564496e2d3030373742353f7374796c653d666f722d7468652d6261646765266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465" alt="Linkedin"></a>
+<a href="https://www.facebook.com/ihar.ali/"><img src="https://camo.githubusercontent.com/2d1ffa69dd491ebeca01b2098cf8233dd09950ff5895abccd5b455ca442abc59/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f46616365626f6f6b2d3138373746323f7374796c653d666f722d7468652d6261646765266c6f676f3d66616365626f6f6b266c6f676f436f6c6f723d7768697465" alt="Facebook"></a>
+<a href="https://www.instagram.com/garikgelios/"><img src="https://camo.githubusercontent.com/b3d4671768bd0f9b6c8f410a25a96e0c5a4d135208d8910461e986f97e7985ab/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f496e7374616772616d2d4534343035463f7374796c653d666f722d7468652d6261646765266c6f676f3d696e7374616772616d266c6f676f436f6c6f723d7768697465" alt="Instagram"></a>
+<a href="https://codepen.io/GarikGelios"><img src="https://camo.githubusercontent.com/9df883a0044327811502d49027e8bdcce09f89266caef16cbaeaf7cf96659977/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f436f646570656e2d3030303030303f7374796c653d666f722d7468652d6261646765266c6f676f3d636f646570656e266c6f676f436f6c6f723d7768697465" alt="CodePen"></a>
+<a href="https://www.sololearn.com/profile/2365878"><img src="https://camo.githubusercontent.com/5388f63b062edfcb781f980e0da9285e21ab910f3d5238e84c8a4c8ac0d11944/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d536f6c6f6c6561726e2d3361343634623f7374796c653d666f722d7468652d6261646765266c6f676f3d536f6c6f6c6561726e266c6f676f436f6c6f723d7768697465" alt="SoloLearn"></a>         
+<a href="https://www.pinterest.com/garikalexeev/my-illustration/"><img src="https://camo.githubusercontent.com/f38949664de6accd7fab712fd4dc7f7a048d6231ef39033d3bac86ffc104720c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f50696e7465726573742d2532334536303032332e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d50696e746572657374266c6f676f436f6c6f723d7768697465" alt="Pinterest"></a>
+<a href="https://stackoverflow.com/users/9293108/garik-gelios"><img src="https://camo.githubusercontent.com/7719feed664e6d0db80662b61f591348ce889dbaf53e8ebb91668f2180d0f220/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f537461636b5f4f766572666c6f772d4645374131363f7374796c653d666f722d7468652d6261646765266c6f676f3d737461636b2d6f766572666c6f77266c6f676f436f6c6f723d7768697465" alt="StackOverflow"></a>
+
+## Personal
+
+- Birthday: 4 July 1990
+- Nationality: Pole
+- Citizenship: Belarus
+- Work permit based on [Karta Polaka](https://www.gov.pl/web/bialorus/karta-polaka-informacje-ogolne)
+- Employment opportunities:
+  - Full-time (Umowa o Pracę)
+  - Contract B2B, [Dane publiczne wpisu (NIP&REGON)](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/SearchDetails.aspx?Id=8abd62b0-7993-423a-8189-2ebadab64dac)
+- Prefer to work:
+  - remotely
+  - hybrid
+
+        
+
 Hi,
 
 I develop software solutions with a diverse skill set that includes marketing and business analytics, project management, and coding. I excel in coordinating organizational processes and ensuring project cohesion. Let my CV show you how I can contribute to your projects.
