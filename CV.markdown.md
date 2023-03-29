@@ -330,6 +330,8 @@ Learned and used: HTML, CSS, Bootstrap, Font Awesome, Adobe Illustrator, SVG, Py
 
 ### [KJ-Taxi.by](https://kj-taxi.by/) 
 
+<img src="https://github.com/GarikGelios/CV/blob/main/assets/img/portfolio/kj-taxi.jpg" width="350" alt="kj-taxi">
+
 *May 2020*, [git](https://github.com/GarikGelios/kj-taxi.by)
 
 Practicing JS made a site for a friend recruiting taxi drivers. Inspired by the design from Pinterest, I implemented my ideas on how to make the site attractive.
